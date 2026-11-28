@@ -1,0 +1,3 @@
+@{
+    MaxAgeHours = 48
+}

@@ -1,0 +1,3 @@
+DeviceId,CollectedAtUtc,DomainEnabled,PrivateEnabled,PublicEnabled
+srv-a.example.invalid,2026-11-27T10:00:00Z,true,true,false
+srv-b.example.invalid,2026-11-27T09:00:00Z,true,true,unknown
