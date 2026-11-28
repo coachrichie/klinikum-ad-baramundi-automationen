@@ -1,0 +1,1 @@
+Welche Windows-Firewallprofile sind auf Klinikservern tatsächlich aktiviert? Ein lesender PowerShell-Audit gleicht eine freigegebene AD-Serverliste mit baramundi-Inventardaten ab und macht deaktivierte Profile sowie Datenlücken sichtbar.
