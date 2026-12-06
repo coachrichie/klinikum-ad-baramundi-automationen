@@ -1,0 +1,1 @@
+Abweichende Serveruhren erschweren die Analyse von Störungen in klinischen Schnittstellen. Der Beitrag zeigt, wie Klinik-IT freigegebene AD-Server mit baramundi-Inventardaten abgleicht und Zeitabweichungen, erfolglose Messungen und Datenlücken im Audit sichtbar macht.
