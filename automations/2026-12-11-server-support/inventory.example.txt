@@ -1,0 +1,3 @@
+DeviceId,CollectedOn,ProductKey
+srv-a.example.invalid,2026-12-11,server-2016-standard
+srv-b.example.invalid,2026-12-11,

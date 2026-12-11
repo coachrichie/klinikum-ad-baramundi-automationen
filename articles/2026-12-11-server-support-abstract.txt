@@ -1,0 +1,1 @@
+Für Klinikserver mit Windows Server 2016 rückt das Ende des erweiterten Supports näher. Der Beitrag zeigt, wie Klinik-IT freigegebene AD-Server mit baramundi-Inventardaten abgleicht und für betroffene Dienste Migration, Wartungsfenster und fachliche Abnahme plant.
