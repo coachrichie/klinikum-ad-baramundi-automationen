@@ -1,0 +1,1 @@
+Der Beitrag zeigt, wie Klinik-IT Windows-Server aus dem lokalen Active Directory mit baramundi-Inventardaten abgleicht. Ein lesender PowerShell-Audit macht Abweichungen beim Echtzeitschutz und Signaturalter sichtbar und kennzeichnet Server, deren Schutzmodus gesondert geprüft werden muss.
