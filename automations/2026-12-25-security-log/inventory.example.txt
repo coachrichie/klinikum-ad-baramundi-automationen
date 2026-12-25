@@ -1,0 +1,3 @@
+DeviceId,CollectedAtUtc,MaximumSizeBytes
+srv-a.example.invalid,2026-12-25T11:00:00Z,33554432
+srv-b.example.invalid,2026-12-25T11:00:00Z,67108864
